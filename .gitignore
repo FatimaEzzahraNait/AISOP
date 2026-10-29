@@ -1,0 +1,35 @@
+
+# ==========================================
+# AISOP - Git Ignore
+# ==========================================
+
+# 1. Modèle volumineux (> 100 Mo)
+/AISOP/models/lof_deduped.joblib
+
+# 2. Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 3. Environnements virtuels
+venv/
+.venv/
+env/
+
+# 4. Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# 5. Cache et fichiers temporaires
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# 6. Logs
+*.log
+
+# 7. Fichiers système
+.DS_Store
+Thumbs.db

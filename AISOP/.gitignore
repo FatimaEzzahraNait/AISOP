@@ -1,0 +1,24 @@
+# Environnements Python
+aisop-env/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets — ne jamais committer
+.env
+
+# Données — jamais de données réelles/volumineuses dans Git
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Base de données locale (contient des données d'exécution, pas du code)
+database/*.db
+
+# Systeme
+.DS_Store
+.vscode/
+.idea/
+.pytest_cache/
+*.log
